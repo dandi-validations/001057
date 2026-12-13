@@ -1,0 +1,39 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 04:54:09,179 [    INFO] Validating 10 files
+2026-12-13 04:54:19,104 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:54:19,336 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:54:20,146 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:54:20,262 [    INFO] [1/10] sub-Dataset-3-Animals-1-to-4/sub-Dataset-3-Animals-1-to-4.nwb: OK
+2026-12-13 04:54:20,459 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:54:20,646 [    INFO] [2/10] sub-Dataset-5-Animals-2-ses-20-to-39/sub-Dataset-5-Animals-2-ses-20-to-39.nwb: OK
+2026-12-13 04:54:20,806 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:54:20,918 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:54:21,018 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:54:21,483 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:54:21,509 [    INFO] [3/10] sub-Dataset-5-Animals-2-ses-40-to-51/sub-Dataset-5-Animals-2-ses-40-to-51.nwb: OK
+2026-12-13 04:54:21,611 [    INFO] [4/10] sub-Dataset-5-Animals-3&4/sub-Dataset-5-Animals-3&4.nwb: OK
+2026-12-13 04:54:22,256 [    INFO] [5/10] sub-Dataset-4-Animal-2-sess-8-to-12/sub-Dataset-4-Animal-2-sess-8-to-12.nwb: OK
+2026-12-13 04:54:22,648 [    INFO] [6/10] sub-Dataset-4-Animal-2-sess-1-to-7/sub-Dataset-4-Animal-2-sess-1-to-7.nwb: OK
+2026-12-13 04:54:22,831 [    INFO] [7/10] sub-Dataset-4-Animal-3-sess-7-to-11/sub-Dataset-4-Animal-3-sess-7-to-11.nwb: OK
+2026-12-13 04:54:23,317 [    INFO] [8/10] sub-Dataset-5-Animal-1/sub-Dataset-5-Animal-1.nwb: OK
+2026-12-13 04:54:24,229 [    INFO] [9/10] sub-Dataset-5-Animals-2-ses-1-to-19/sub-Dataset-5-Animals-2-ses-1-to-19.nwb: OK
+2026-12-13 04:54:26,478 [    INFO] [10/10] sub-Dataset-4-Animal-3-sess-1-to-6/sub-Dataset-4-Animal-3-sess-1-to-6.nwb: OK
+2026-12-13 04:54:27,792 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 10
+By severity:
+  INFO: 10
+By validator:
+  dandi: 10
+By standard:
+  DANDI-LAYOUT: 10
+2026-12-13 04:54:27,792 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.54.07Z-3869.log
+2026-12-13 04:54:28,557 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.54.28Z-7920.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
